@@ -1,0 +1,11 @@
+# Java compiled files
+*.class
+
+# Maven build directories
+**/target/
+
+# Asteroids build output
+Asteroids/out/
+
+# Log files
+*.log
