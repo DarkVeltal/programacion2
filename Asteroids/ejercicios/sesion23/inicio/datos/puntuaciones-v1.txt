@@ -1,0 +1,4 @@
+version=1
+Ana;30
+Bea\;la rápida;12
+Luis\\García;45

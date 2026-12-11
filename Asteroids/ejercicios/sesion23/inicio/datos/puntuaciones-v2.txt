@@ -1,0 +1,4 @@
+version=2
+Ana;30;sin-fecha
+Bea\;la rápida;12;sin-fecha
+Luis\\García;45;sin-fecha
