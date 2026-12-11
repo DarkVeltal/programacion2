@@ -1,0 +1,17 @@
+1. Se utiliza Iterator junto con it.remove para eliminar elementos de una coleccion cuando se esta recorriendo.
+Cuando se usa un for-each, Java ya usa un iterador. Si modificamos directamente la coleccion con list.remove(elemento) cuando Java ya esta usando el recorrido de su propio iterador, este puede detectar que la coleccion cambio. 
+La excepcion que arroja se llama ConcurrentModificationException.
+it.remove() borra el último elemento que el iterador nos devuelve y se actualiza, permitiendo continuar el recorrido sin que nos arroje la excepcion.
+
+2. formatearResumen() recibe locale porque es para que el juego agarre la forma en que se representan ciertos numeros de cada region o idioma. Para puntos = 12500 y precision = 87.5, los resultados serían:
+Configuración	Separador de miles	Separador decimal
+Locale.US	Coma (,)	Punto (.)
+Locale.GERMANY	Punto (.)	Coma (,)
+Entonces quedaria asi:
+Locale.US
+PILOTO HAL-99 | PUNTOS 12,500 | PRECISION 87.5%
+
+Locale.GERMANY
+PILOTO HAL-99 | PUNTOS 12.500 | PRECISION 87,5%
+
+No usamos String.format() porque Java usaria la configuración regional predeterminada del entorno.
